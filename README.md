@@ -117,9 +117,6 @@ Mobile_Sales_Performance_Analysis/
 ├── Dataset/
 │   └── Mobile_Sales_Dataset.xlsx
 │
-├── Documentation/
-│   └── Cleaning_Log.xlsx
-│
 └── README.md
 ```
 
