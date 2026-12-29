@@ -92,7 +92,7 @@ These filters allow users to explore sales performance across different categori
 
 ## Dashboard Preview
 
-![Mobile Sales Performance Dashboard](Dashboard/Mobile_Sales_Dashboard.png)
+![Mobile Sales Dashboard](Dashboard/Mobile_sales_dashboard.png)
 
 ## Key Business Value
 
