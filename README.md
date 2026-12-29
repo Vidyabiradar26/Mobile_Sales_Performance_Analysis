@@ -1,53 +1,86 @@
-# 📱 Mobile Sales Performance Analysis
+# Mobile Sales Performance Analysis
 
-## 📌 Project Overview
-This project focuses on analysing mobile sales data to understand sales performance, identify trends, and discover customer purchasing patterns using Excel and Power BI.
+## Project Overview
 
-The analysis helps transform raw sales data into meaningful business insights through an interactive Power BI dashboard.
+This project focuses on analysing mobile phone sales data using **Microsoft Excel and Power BI**. The objective is to understand sales performance, identify trends, explore customer preferences, and generate meaningful business insights through an interactive dashboard.
 
-## 🎯 Problem Statement
-Businesses need to understand how their mobile products perform across different time periods, brands, cities, and payment methods. Without proper analysis, identifying sales trends and customer preferences can be difficult.
+The analysis covers mobile sales transactions recorded between October 2021 and October 2024.
 
-This project analyses mobile sales transactions to provide insights that can support better business decisions.
+## Problem Statement
 
-## 🎯 Project Objectives
+Businesses need to understand how their mobile products perform across different time periods, cities, brands, and payment methods.
+
+Without proper analysis, it can be difficult to identify sales trends, understand customer preferences, and make informed business decisions.
+
+This project uses data analysis and interactive visualisation to explore mobile sales performance and support better decision-making.
+
+## Project Objectives
+
 - Analyse overall mobile sales performance.
-- Identify monthly sales trends.
-- Compare sales across mobile brands and models.
-- Understand customer preferences and ratings.
+- Track monthly sales trends over time.
+- Identify sales performance across different cities and mobile brands.
+- Understand customer preferences for mobile models.
 - Analyse transactions by payment method.
-- Identify sales patterns across cities and days of the week.
-- Present key performance indicators through an interactive dashboard.
+- Examine customer rating distribution.
+- Identify sales patterns across different days of the week.
+- Build an interactive Power BI dashboard.
 
-## 🛠️ Tools & Technologies
-- **Microsoft Excel:** Data understanding and preparation.
-- **Power BI:** Data modelling, DAX measures, dashboard creation and visualization.
+## Tools and Technologies
 
-## 📂 Dataset Overview
-- Total Records: 3,835 transactions
-- Total Columns: 15
-- Date Range: 9 October 2021 – 8 October 2024
+| Tool | Purpose |
+|---|---|
+| Microsoft Excel | Data inspection and preparation |
+| Microsoft Power BI | Data modelling, visualisation, and dashboard creation |
 
-## 📊 Key Performance Indicators (KPIs)
+## Dataset Description
+
+- **Total Records:** 3,835 transactions
+- **Total Columns:** 15
+- **Date Range:** 9 October 2021 – 8 October 2024
+
+The dataset contains mobile sales transaction details used to analyse sales performance, products, customers, payment methods, and ratings.
+
+## Project Methodology
+
+### 1. Data Understanding and Preparation – Excel
+
+- Imported and inspected the dataset.
+- Reviewed the columns and data types.
+- Checked the data for missing values and inconsistencies.
+- Prepared the dataset for analysis.
+
+### 2. Data Analysis and Visualisation – Power BI
+
+- Imported the prepared dataset into Power BI.
+- Created measures for key performance indicators.
+- Developed charts to analyse different aspects of mobile sales.
+- Added interactive slicers to enable dynamic filtering.
+- Designed a consolidated dashboard for business users.
+
+## Key Performance Indicators (KPIs)
+
 The dashboard includes the following KPIs:
 
-1. **Total Sales:** Overall revenue generated.
+1. **Total Sales:** Overall revenue generated from mobile sales.
 2. **Total Quantity:** Total quantity of mobile units sold.
 3. **Average Selling Price:** Average selling price per unit.
 4. **Total Transactions:** Total number of sales transactions.
 
-## 📈 Dashboard Analysis
-The interactive dashboard covers:
+## Dashboard Analysis
 
-- Monthly Sales Trend
-- Sales by City
-- Customer Ratings Distribution
-- Transactions by Payment Method
-- Sales by Mobile Model
-- Sales by Day of Week
+The interactive dashboard includes the following visualisations:
 
-## 🎛️ Interactive Features
-Users can explore the dashboard using slicers for:
+- **Monthly Sales Trend:** Tracks sales performance over time.
+- **Sales by City:** Compares sales across different cities.
+- **Customer Ratings Distribution:** Shows the distribution of transaction ratings.
+- **Transactions by Payment Method:** Analyses the use of different payment methods.
+- **Sales by Mobile Model:** Compares sales performance across mobile models.
+- **Sales by Day of Week:** Identifies sales patterns across weekdays.
+
+### Interactive Filters
+
+The dashboard includes slicers for:
+
 - Brand
 - Payment Method
 - Mobile Model
@@ -57,15 +90,23 @@ Users can explore the dashboard using slicers for:
 
 These filters allow users to explore sales performance across different categories and time periods.
 
-## 💡 Business Value
-The analysis can help businesses:
-- Monitor overall sales performance.
-- Understand product and brand performance.
-- Identify changes in monthly sales.
-- Understand customer ratings and payment preferences.
-- Explore differences in sales across locations and weekdays.
+## Dashboard Preview
 
-## 📁 Repository Structure
+![Mobile Sales Performance Dashboard](Dashboard/Mobile_Sales_Dashboard.png)
+
+## Key Business Value
+
+This analysis helps businesses:
+
+- Monitor overall sales performance.
+- Understand sales trends over time.
+- Compare the performance of mobile brands and models.
+- Understand customer ratings and payment preferences.
+- Explore sales patterns across cities and weekdays.
+- Use interactive filters to investigate specific business segments.
+
+## Repository Structure
+
 ```text
 Mobile_Sales_Performance_Analysis/
 │
@@ -82,7 +123,15 @@ Mobile_Sales_Performance_Analysis/
 └── README.md
 ```
 
-## 🏁 Conclusion
-This project demonstrates how Excel and Power BI can be used to analyse sales data, identify meaningful patterns, and communicate business insights through an interactive dashboard.
+## Conclusion
 
-The project strengthened practical skills in data preparation, analysis, KPI development, and data visualization.
+This project demonstrates the use of Excel and Power BI to prepare, analyse, and visualise mobile sales data.
+
+The interactive dashboard provides a consolidated view of sales performance and enables users to explore trends and customer preferences through different filters.
+
+It also demonstrates practical skills in data preparation, KPI development, data visualisation, and business-focused analysis.
+
+
+
+
+
